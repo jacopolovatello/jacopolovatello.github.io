@@ -114,7 +114,7 @@ hr {
 }
 
 .workimg {
-    width: 80%;
+    width: max(80%, min(100%, 500px));
     margin: auto;
     text-align: center;
 }
